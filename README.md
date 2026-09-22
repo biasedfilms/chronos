@@ -89,29 +89,15 @@ The result card is generated at:
 
 It uses the current live CHRONOS values at the moment the card is generated, so the downloaded image reflects the latest lifetime statistics and birthday countdown.
 
-## Local Development
+## License
 
-CHRONOS is a static website and can be run with any simple local web server.
+MIT LICENSE
 
-For example, with VS Code and Live Server:
-
-```text
-Open index.html
-→ Start Live Server
-→ Open the provided localhost URL
-```
-
-## Deployment
-
-CHRONOS can be deployed as a static site through Vercel or GitHub Pages.
-
-No backend is required.
+---
 
 ## Author
 
 **Mikael Kalesaran**
-
-© 2026 Mikael Kalesaran. All rights reserved.
 
 ---
 
